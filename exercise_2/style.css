@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+:root {
+    --fonte1: Verdana, Geneva, Tahoma, sans-serif;
+    --fonte2: 'Passion One', cursive;
+    --fonte3: 'Sriracha', cursive;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html, body {
+    min-height: 100vh;
+    background-color: white;
+    font-family: var(--fonte1);
+}
+
+header {
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding-top: 30px;
+    font-family: var(--fonte1);    
+    font-weight: bold;
+}
+
+h1 {
+ font-size: 10vw;
+ font-variant: small-caps;
+ font-family: var(--fonte2);
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+span {
+    font-weight: normal;
+}
+
+
+
+main p {
+    font-family: var(--fonte3);
+    font-size: 4rem;
+    line-height: 2em;
+    margin: 0.5em;
+    width: 50%;
+}
+
+.container {
+    background-image: url(./imagens/background001.jpg);
+    background-position: right center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    width: 100%;
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+}
+
+.content {
+    position: relative;
+    display: inline-block;
+    background-color: rgba(1, 23, 5, 0.634);
+    margin-left: 2%;
+    color: white;
+    padding: 5px;
+  
+ 
+}
+
+.content p {
+    margin: 0px;
+    width: 100%;
+}
+
+#second {
+    background-image: url(./imagens/background002.jpg);
+}
+
+#second .content {
+    background-color: rgba(51, 51, 51, 0.459);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.832);
+}
+
+footer {
+    background-color: black;
+    text-align: center;
+    color: white;
+    font-family: var(--fonte1);
+    padding: 1px;    
+}
+
+footer a {
+    font-weight: bold;
+}
+
+@media (max-width: 1265px) {
+    main p{
+        font-size: 3rem;
+    }
+
+}
+
+@media (max-width: 812px) {
+    main p {
+        font-size: 2rem;
+    }
+
+}
+
+@media (max-width: 630px) {
+    main p {
+        font-size: 1rem;
+    }
+
+    footer p {
+        font-size: 0.8rem;
+    }
+}

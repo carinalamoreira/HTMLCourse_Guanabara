@@ -1,0 +1,122 @@
+body {
+    background-color: #c5ebd6;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+header {
+    background: linear-gradient(to top, rgba(30, 125, 30, 0.749), rgba(129, 218, 91, 0.51));
+    color: white;
+    
+}
+
+header :is(h1,p) {
+    text-align: center;
+    padding: 15px;
+}
+
+nav > a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+nav > a:hover {
+    background-color: rgba(7, 58, 5, 0.476);
+    border-radius: 5px;
+}
+
+h3 {
+    background: linear-gradient(to right, rgba(150, 232, 150, 0.682), transparent);
+}
+
+h2,h3 {
+    font-family: Android;
+    color: rgb(1, 90, 1);
+}
+
+
+
+.first {
+    background-color: white;
+    width: 70%;
+    margin: auto;
+}
+
+picture {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+
+main {
+    padding: 30px;
+}
+
+section {
+    padding: 5px 20px
+}
+
+@font-face {
+    font-family: Android;
+    src: url(./fontes/idroid.otf);
+}
+
+.androidvideo {
+    background-color: rgba(30, 125, 30, 0.749);
+    display: flex;
+    justify-content: center;
+    width: calc(100% + 40px);
+    margin-left: -20px;
+}
+
+p > a {
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(15, 101, 15);
+}
+
+footer {
+    background-color: rgba(30, 125, 30, 0.749);
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+p,h1 {
+    margin: 0px;
+}
+
+p {
+    text-indent: 2rem;
+    margin: 10px;
+}
+
+.second {
+    background-color: rgba(150, 232, 150, 0.682);
+    border-radius: 0 0 5px 5px;
+    box-shadow: 8px 7px 8px -6px rgba(42, 74, 47, 0.664);
+}
+
+.finaltext {
+    color: white;
+    font-weight: bold;
+    background-color: green;
+    border-radius: 5px 5px 0 0;
+}
+.my_list {
+    list-style-position: inside;
+    columns: 2;
+    list-style: none;
+}
+
+li::before {
+    content: "✔️";
+}
+
+img {
+    width: 100%;
+}
